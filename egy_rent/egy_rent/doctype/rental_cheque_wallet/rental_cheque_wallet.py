@@ -68,4 +68,4 @@ class RentalChequeWallet(Document):
 			new_chq.current_cheque_status = "Draft"
 			new_chq.insert()
 
-		frappe.db.commit()
+		pass  # v16: removed frappe.db.commit() inside doc hook

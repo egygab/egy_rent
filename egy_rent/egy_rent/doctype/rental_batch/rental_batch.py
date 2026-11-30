@@ -42,7 +42,7 @@ class RentalBatch(Document):
 			child.insert(ignore_permissions=True)
 			child.submit()
 
-		frappe.db.commit()
+		pass  # v16: removed frappe.db.commit() inside doc hook
 
 
 
